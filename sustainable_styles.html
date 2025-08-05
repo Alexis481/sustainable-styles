@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DashWear</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', sans-serif;
+    }
+    body {
+      background: #fff;
+      color: #111;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px; 
+      background: #111;
+      color: #fff;
+    }
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 2px;
+    }
+    nav a {
+      margin-left: 20px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1600185365295-df3e4f7fbd29?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 48px;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+    }
+    .products {
+      padding: 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .product {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .product:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .product img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .product h3 {
+      margin: 15px 0 10px;
+    }
+    .product p {
+      color: #555;
+    }
+    .buy-btn {
+      margin-top: 15px;
+      display: inline-block;
+      padding: 10px 20px;
+      background: #111;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DashWear</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Men</a>
+      <a href="#">Women</a>
+      <a href="#">Sale</a>
+      <a href="#">Cart</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Performance Meets Style</h2>
+  </section>
+
+  <section class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1612423284934-464e57f48978?auto=format&fit=crop&w=600&q=80" alt="Sneaker" />
+      <h3>SpeedRunner Pro</h3>
+      <p>$120.00</p>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1585386959984-a4155223c2a0?auto=format&fit=crop&w=600&q=80" alt="Jacket" />
+      <h3>UltraFlex Jacket</h3>
+      <p>$89.99</p>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1562158070-9b0b2315b731?auto=format&fit=crop&w=600&q=80" alt="Sportswear" />
+      <h3>AirDry Tee</h3>
+      <p>$35.00</p>
+      <a href="#" class="buy-btn">Buy Now</a>
+    </div>
+  </section>
+</body>
+</html>
